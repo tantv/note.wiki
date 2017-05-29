@@ -1,6 +1,6 @@
 * Open a Terminal
 * cd to your project directory
-* git remote add upstream <url-of-original-repository>
+* git remote add upstream [url-of-original-repository]
 * git branch and verify you are on master branch
 * git pull --rebase upstream master
 
